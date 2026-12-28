@@ -16,6 +16,9 @@ Toolify is a collection of 38 free online tools that work right in your browser 
 - [BMI Calculator](https://toolify.cv/bmi-calculator/) — check your body mass index.
 - [Text Summarizer](https://toolify.cv/text-summarizer/) — condense long text into the key points.
 - [Password Generator](https://toolify.cv/password-generator/) — generate strong, random passwords.
+- [Sleep Calculator](https://toolify.cv/sleep-calculator/) — work out bedtimes and wake times.
+- [JSON to CSV Converter](https://toolify.cv/json-to-csv-converter/) — convert JSON data to CSV.
+- [Water Intake Calculator](https://toolify.cv/water-intake-calculator/) — estimate how much water to drink each day.
 
 Explore all 38 tools on the [Toolify homepage](https://toolify.cv).
 

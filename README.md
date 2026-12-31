@@ -19,6 +19,9 @@ Toolify is a collection of 38 free online tools that work right in your browser 
 - [Sleep Calculator](https://toolify.cv/sleep-calculator/) — work out bedtimes and wake times.
 - [JSON to CSV Converter](https://toolify.cv/json-to-csv-converter/) — convert JSON data to CSV.
 - [Water Intake Calculator](https://toolify.cv/water-intake-calculator/) — estimate how much water to drink each day.
+- [Number to Words Converter](https://toolify.cv/number-to-words-converter/) — convert numbers into words.
+- [Time Duration Calculator](https://toolify.cv/time-duration-calculator/) — work out the duration between two times.
+- [Screen Resolution Checker](https://toolify.cv/screen-resolution-checker/) — check your screen resolution.
 
 Explore all 38 tools on the [Toolify homepage](https://toolify.cv).
 
